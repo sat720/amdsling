@@ -1,0 +1,16 @@
+{
+  "name": "nutrigen",
+  "version": "1.0.0",
+  "description": "Smart Dietary Assistant",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "axios": "^1.15.1",
+    "cors": "^2.8.5",
+    "dotenv": "^17.4.2",
+    "express": "^4.18.2",
+    "node-fetch": "^2.7.0"
+  }
+}
